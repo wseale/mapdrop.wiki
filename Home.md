@@ -6,9 +6,14 @@ Phone-Based, Google Tango
 - Pixel? No
 - Asus ZenFone AR? Not released yet.
 - Google Daydream cross-compatible?
+- http://www.theverge.com/2016/2/23/11094020/google-lenovo-project-tango-indoor-navigation
+- OASIS https://www.youtube.com/watch?v=QnJ9YErouZc
+- http://web.media.mit.edu/~sra/oasis.html
 
 Phone-Based, AR Toolkit/Unity
  - Google Pixel: $650
+
+
 
 Other Notes:
 - OpenSLAM
